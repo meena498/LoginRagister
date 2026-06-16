@@ -1,0 +1,57 @@
+﻿@{
+    ViewData["Title"] = "Employee";
+}
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+<style>
+    body {
+        background-color: #f4f6f9;
+    }
+
+    .dashboard-container {
+        max-width: 500px;
+        margin: 100px auto;
+        background: white;
+        padding: 40px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        /* important */
+        position: relative;
+    }
+
+    .logout-wrapper {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    .logout-btn {
+        padding: 10px 22px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+</style>
+<!-- Logout button top-right -->
+<div class="logout-wrapper" style="margin-top: 1%;">
+    <a href="/Account/Login"
+       class="btn btn-danger logout-btn">
+        Logout
+    </a>
+</div>
+
+<div class="dashboard-container">
+
+   
+    <h2 class="dashboard-title">
+        Welcome to Dashboard
+    </h2>
+
+    <p class="dashboard-text">
+        You are logged in successfully 🎉
+    </p>
+
+</div>

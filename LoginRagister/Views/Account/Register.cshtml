@@ -1,0 +1,75 @@
+﻿@{
+    Layout = null;
+}
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        /* niche shift */
+        padding-top: 60px;
+        background-color: #f7f7f7;
+    }
+
+    .register-container {
+        max-width: 400px;
+        width: 100%;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .form-control {
+        margin-bottom: 15px;
+    }
+
+    .btn-register {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .text-center {
+        margin-top: 20px;
+    }
+
+    html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+</style>
+<body>
+
+    <div class="register-container">
+        <h3 class="text-center">Register</h3>
+
+        <form method="post">
+            <div class="form-group">
+                <input type="text" name="FullName" class="form-control" placeholder="Full Name" required />
+            </div>
+
+            <div class="form-group">
+                <input type="email" name="Email" class="form-control" placeholder="Email" required />
+            </div>
+
+            <div class="form-group">
+                <input type="password" name="Password" class="form-control" placeholder="Password" required />
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary btn-register">Register</button>
+            </div>
+        </form>
+
+        <div class="text-center">
+            <p>Already have an account? <a href="/Account/Login">Login here</a></p>
+        </div>
+    </div>
+
+   
+</body>
